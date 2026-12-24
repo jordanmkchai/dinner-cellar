@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext", "moduleResolution": "Bundler", "jsx": "react-jsx",
+    "strict": true, "noEmit": true, "skipLibCheck": true,
+    "allowImportingTsExtensions": true, "types": ["node", "react", "react-dom"]
+  },
+  "files": [
+    "floot-shims.d.ts", "../components/LabelScanner.tsx", "../components/AddWineDialog.tsx", "../pages/setup.tsx",
+    "../endpoints/access/setup_POST.ts", "../endpoints/access/setup-status_GET.ts",
+    "../endpoints/host/label-scan_POST.ts", "../endpoints/host/label-scan-settings_GET.ts", "../endpoints/host/label-scan-settings_POST.ts",
+    "../helpers/getSetServerSession.tsx", "../helpers/telegramServer.tsx"
+  ]
+}

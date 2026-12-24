@@ -1,32 +1,21 @@
 # Dinner Cellar
 
-Private wine inventory and dinner checkout application, built with Floot and AI-assisted development.
+Wine inventory, dinner checkout and pickup information, built with Floot.
 
-Guests browse and filter wines, choose bottle quantities and confirm checkout. Hosts manage stock, review fridge/shelf pickup information, reverse mistaken checkouts and configure Telegram notifications.
+## Run your own copy
 
-## Repository contents
+The [Floot starter](template/README.md) gives each owner an independent app with an empty inventory, private owner access, guest links and optional bottle-label recognition. Each owner uses their own Floot account and pays their own hosting/AI costs.
 
-- `pages/`, `components/`, `helpers/`, `endpoints/`, `base.css`: current Floot application source and tests.
-- `helpers/schema.tsx`: generated TypeScript database structure only; no database rows.
-- `static/__dev/dependencies.json`: Floot dependency reference.
-- `docs/CV-project-notes.md`: project evidence, CV wording and verification limitations.
-- `docs/ARCHITECTURE.md`: system overview and runtime requirements.
-- `EXPORT-MANIFEST.json`: source version and file checksums.
+Start with the [setup guide](template/docs/SETUP.md), or give your Floot-connected assistant [the rebuild instructions](template/INSTALL-IN-FLOOT.md). Floot public-project duplication requires paid plans on both sides; rebuilding from source requires setup and verification in your own account.
 
-No live database, database dump, inventory workbook, wine photos, user/contact records, guest invitations, credentials, setup codes or operational test fixtures are included. UI kit example/demo files are omitted; application dependencies remain included.
+Template `0.1.0-rc.1` has passed 42 local tests and a scoped TypeScript check. It has not yet been deployed as a public Floot template, tested with a real bottle-recognition call, or verified on a physical phone. See [verification details](template/docs/VERIFICATION.md).
 
-## Runtime
+No real inventory, photos, accounts, contacts, credentials or Telegram destination are distributed. Synthetic test fixtures are clearly identified. Bottle scanning is off by default, host-only and subject to explicit image-processing/credit consent.
 
-This is a source snapshot of a Floot-hosted app, not a standalone npm application. Floot supplies routing, bundling, endpoint execution, environment configuration and built-in services. The repository does not include a local development server, a runnable package.json or a database restore. Do not assume `npm start` works.
+## Original project and CV evidence
 
-To continue development, use the existing Floot project or adapt its runtime explicitly. Configure secrets through the platform's secure resource settings. GitHub changes do not automatically synchronize to Floot or publish the website.
+Root application files remain the earlier source archive. Use `template/` for the reusable starter. Existing [CV notes](docs/CV-project-notes.md) and [architecture notes](docs/ARCHITECTURE.md) describe the original project and its historical verification.
 
-## Verification
+This repository is not a standalone desktop app. GitHub changes do not automatically update or publish a Floot project. Copies receive no automatic updates; follow the [update procedure](template/docs/UPDATES.md).
 
-Exported 29 September 2026 from Floot source version `1790392241234`. Last recorded application verification on 26 September: TypeScript checks clean; eight default spec files passed, zero failed; two hook specs excluded by default. This export did not rerun application tests. Latest production publication is not established by this source archive.
-
-The initial spreadsheet migration contained 36 wine records, 58 bottles and 36 photos across six storage locations. These are historical project metrics, not included records or current inventory counts.
-
-## Attribution
-
-Product requirements and iteration were directed by the project owner. Implementation and technical verification used Codex agents. Floot provides the platform and seeded UI components. No additional open-source license is assigned by this export.
+Floot supplies the runtime and seeded UI components. Dependencies retain their own terms. This update does not change the repository's licensing terms.

@@ -1,0 +1,11 @@
+.panel { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface, var(--card)); display: grid; gap: .75rem; }
+.panel h3, .panel p { margin: 0; }
+.panel p { font-size: .875rem; line-height: 1.5; color: var(--muted-foreground); }
+.consent, .suggestion { display: flex; align-items: flex-start; gap: .7rem; line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.review { display: grid; gap: .75rem; }
+.suggestion { padding: .65rem; border: 1px solid var(--border); border-radius: .5rem; overflow-wrap: anywhere; }
+.suggestion span { display: grid; gap: .2rem; min-width: 0; }
+.suggestion small { color: var(--muted-foreground); }
+.panel .error { color: var(--destructive); }
+@media (max-width: 480px) { .actions > button { width: 100%; } }

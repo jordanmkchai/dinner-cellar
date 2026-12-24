@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+private/
+local-private/
+*setup-code*
+*setup-output*
+*.sql.gz
+*.xlsx
+*.sqlite*
+coverage/
+test-results/
+playwright-report/
+verification/node_modules/
+verification/npm-cache/
