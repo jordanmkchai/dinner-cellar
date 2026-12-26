@@ -2,13 +2,15 @@
 
 Wine inventory, dinner checkout and pickup information, built with Floot.
 
+[Built by Jordan Chai](https://jordanchaibuilds.com/). Copyright (c) 2026 Jordan Chai for first-party project work.
+
 ## Run your own copy
 
 The [Floot starter](template/README.md) gives each owner an independent app with an empty inventory, private owner access, guest links and optional bottle-label recognition. Each owner uses their own Floot account and pays their own hosting/AI costs.
 
 Start with the [setup guide](template/docs/SETUP.md), or give your Floot-connected assistant [the rebuild instructions](template/INSTALL-IN-FLOOT.md). Floot public-project duplication requires paid plans on both sides; rebuilding from source requires setup and verification in your own account.
 
-Template `0.1.0-rc.1` has passed 42 local tests and a scoped TypeScript check. It has not yet been deployed as a public Floot template, tested with a real bottle-recognition call, or verified on a physical phone. See [verification details](template/docs/VERIFICATION.md).
+Template `0.1.1-rc.1` adds author attribution to the starter. Local verification and remaining runtime limits appear in [verification details](template/docs/VERIFICATION.md). It has not yet been deployed as a public Floot template, tested with a real bottle-recognition call, or verified on a physical phone.
 
 No real inventory, photos, accounts, contacts, credentials or Telegram destination are distributed. Synthetic test fixtures are clearly identified. Bottle scanning is off by default, host-only and subject to explicit image-processing/credit consent.
 

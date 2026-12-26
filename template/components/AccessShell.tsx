@@ -1,6 +1,8 @@
+// Copyright (c) 2026 Jordan Chai.
 import React from "react";
 import { Link } from "react-router-dom";
 import { Wine } from "lucide-react";
+import { AuthorCredit } from "./AuthorCredit";
 import styles from "./AccessShell.module.css";
 
 type AccessShellProps = {
@@ -28,7 +30,7 @@ export default function AccessShell({ eyebrow, title, description, children, cla
         <p className={styles.description}>{description}</p>
         <div className={styles.body}>{children}</div>
       </main>
-      <footer className={styles.footer}><span>DINNER CELLAR</span><span>Kept with care, shared for the table.</span></footer>
+      <footer className={styles.footer}><span>DINNER CELLAR</span><span>Kept with care, shared for the table.</span><AuthorCredit /></footer>
     </div>
   );
 }

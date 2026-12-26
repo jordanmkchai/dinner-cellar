@@ -42,4 +42,6 @@ This package is a prepared release candidate. No new Floot template project or p
 
 ## Attribution
 
+[Built by Jordan Chai](https://jordanchaibuilds.com/). Copyright (c) 2026 Jordan Chai for first-party project work.
+
 Dinner Cellar requirements and iteration belong to the project owner. Implementation used Codex with Floot. Floot provides the platform and seeded UI components; dependencies retain their own licenses. This package does not change the existing repository's licensing terms.

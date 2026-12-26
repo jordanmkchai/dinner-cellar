@@ -52,7 +52,7 @@
 .shelf { min-height:2.4rem; display:flex; align-items:center; justify-content:space-between; border-top:1px solid hsla(31,22%,78%,.65); font-size:.7rem; }
 .shelf small { color:var(--muted-foreground); }
 .empty { padding:1.3rem; border:1px dashed var(--border); border-radius:var(--radius-md); color:var(--muted-foreground); text-align:center; }
-.footer { display:flex; justify-content:space-between; gap:1rem; margin-top:3rem; padding-top:1rem; border-top:1px solid hsla(31,22%,78%,.65); color:var(--muted-foreground); font-size:.62rem; }
+.footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-top:3rem; padding-top:1rem; border-top:1px solid hsla(31,22%,78%,.65); color:var(--muted-foreground); font-size:.62rem; }
 .footer span:first-child { font-size:.55rem; font-weight:600; letter-spacing:.14em; }
 @media(max-width:1100px) { .frame { grid-template-columns:215px minmax(0,1fr); } .content { padding-top:2.7rem; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:700px) { .frame { display:block; } .sidebar { min-height:auto; flex-direction:row; align-items:center; justify-content:space-between; padding:.85rem 1.1rem; } .brandIcon { width:2.2rem; height:2.2rem; } .brand small,.navCaption,.sideNote { display:none; } .topbar { height:3.5rem; padding:0 1.2rem; font-size:.52rem; } .content { padding:2.3rem 1.2rem 1.4rem; } .intro { margin-bottom:1.8rem; } .content h1 { font-size:clamp(2.7rem,11vw,3.6rem); } .stats { gap:.6rem; } .stats article { min-height:124px; padding:.95rem; } .stats article strong { font-size:2.25rem; } .fridges { grid-template-columns:1fr; } .storage { margin-top:2.6rem; } }

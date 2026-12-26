@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Jordan Chai.
 import React from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "react-router-dom";
@@ -5,6 +6,7 @@ import { LockKeyhole, Wine } from "lucide-react";
 import { Button } from "../components/Button";
 import { getCellarSummary } from "../endpoints/cellar/summary_GET.schema";
 import CellarMenu from "../components/CellarMenu";
+import { AuthorCredit } from "../components/AuthorCredit";
 import styles from "./_index.module.css";
 
 export default function IndexPage() {
@@ -46,7 +48,7 @@ export default function IndexPage() {
               </section>
             </>
           )}
-          <footer className={styles.footer}><span>DINNER CELLAR</span><span>Shared for the table, kept with care.</span></footer>
+          <footer className={styles.footer}><span>DINNER CELLAR</span><span>Shared for the table, kept with care.</span><AuthorCredit /></footer>
         </div>
       </main>
     </div>

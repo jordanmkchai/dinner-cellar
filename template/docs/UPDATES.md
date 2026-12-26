@@ -1,6 +1,8 @@
 # Updating independent copies
 
-Template version: `0.1.0-rc.1`.
+Template version: `0.1.1-rc.1`.
+
+This patch candidate adds the linked author credit and shared mark to overview and access-screen footers, plus author metadata and first-party copyright notices. Existing branding and third-party notices remain. No database migration or inventory change is needed. See [change notes](CHANGELOG.md).
 
 Each Floot project owns its code, data and integration settings. Neither the author's live app nor GitHub pushes update recipient copies automatically.
 
